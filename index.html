@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>FlowForge</title>
+    <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="page1">
+        <div class="navbar">
+            <h1>FlowForge</h1>
+            <h3>Canvas</h3>
+            <button class="deploy">Deploy</button>
+        </div>
+         <div class="canvas-inner">
+        <svg id="connections" style="position:absolute; top:0; left:0; width:100%; height:100%; pointer-events:none;">
+        </svg>
+        </div>
+        <div id="info">
+            <button class="info-close" aria-label="Close details">&times;</button>
+            <div class="info-nav">
+                <h1>React</h1>
+                <h2>Frontend</h2>
+            </div>
+            <div class="version">
+                <h3>Version</h3>
+                <h4>19.2</h4>
+            </div>
+            <div class="company">
+                <h3>Company</h3>
+                <h4>Meta</h4>
+            </div>
+            <div class="language">
+                <h3>Language</h3>
+                <h4>Javascript</h4>
+            </div>
+            <div class="description">
+                <h3>Description</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse a quam natus necessitatibus dolore! Minima quo id voluptate.</p>
+            </div>
+            <button class="website">
+                <h2>Website</h2>
+            </button>
+            <button class="repository">
+                <h2>Repository</h2>
+            </button>
+        </div>
+    </div>
+    <div id="search-page">
+        <div class="tech-buttons">
+            <button>All Assets</button>
+            <button class="frontend">Frontend</button>
+            <button class="backend">Backend</button>
+            <button class="database">DataBase</button>
+            <button class="cloud">Cloud</button>
+            <button class="ai">AI</button>
+        </div>
+        
+        <div class="tech-container">
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="script.js"></script>
+</body>
+</html>
